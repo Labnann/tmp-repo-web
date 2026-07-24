@@ -7,6 +7,13 @@ function endResponseWithJSON(res, data, status = 200) {
     res.end(JSON.stringify(data));
 }
 
+
+function getId(urlPath) {
+  const segments = urlPath.split('/');
+  return segments[2] || null;
+}
+
+
 function endResponseWithText(res, text, status = 200) {
     res.writeHead(status, {
         "Content-Type": "text/plain",
