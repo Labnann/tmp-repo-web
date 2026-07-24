@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<!-- This is a sample form. Please change it and make something similar. -->
+<!-- Bring the HTML as  part of next lab performance class. This will be your frontend.-->
+ 
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Product Listing</title>
+</head>
+<body>
+ 
+<h1>Product Listing</h1>
+ 
+<form action="http://127.0.0.1:3000/create" method="POST">
+    <p>
+        <label>Product ID</label><br>
+        <input type="text" name="id">
+    </p>
+ 
+    <p>
+        <label>Product Name</label><br>
+        <input type="text" name="name">
+    </p>
+ 
+    <p>
+        <label>Category</label><br>
+        <input type="text" name="category">
+    </p>
+ 
+    <p>
+        <label>Price</label><br>
+        <input type="text" name="price">
+    </p>
+ 
+    <button type="submit">Save</button>
+</form>
+ 
+<hr>
+ 
+<input id="searchfield" type="text">
+<button id="send">Search</button>
+ 
+<p>Search details here</p>
+ 
+<hr>
+ 
+<table border="1">
+    <tr>
+        <th>Field</th>
+        <th>Value</th>
+    </tr>
+    <tr>
+        <td>Product ID</td>
+        <td id="product-id"></td>
+    </tr>
+    <tr>
+        <td>Product Name</td>
+        <td id="product-name"></td>
+    </tr>
+    <tr>
+        <td>Category</td>
+        <td id="product-category"></td>
+    </tr>
+    <tr>
+        <td>Price</td>
+        <td id="product-price"></td>
+    </tr>
+</table>
+<script src="index.js"></script>
+ 
+</body>
+</html>
+

@@ -1,0 +1,24 @@
+Disclaimer: AI generated text is not permitted to answer the following questions.
+
+Answer the following questions:
+
+
+
+Q1. How did we set-up the project structure for frontend and
+backend code?
+
+
+
+Q2. How did you host the frontend part of the code? Where is it hosted?
+
+
+
+
+
+
+Q3. How did you host the backend part of the code? Where is it hosted?
+
+
+
+
+Q4. What is the purpose of the helper.js file?
