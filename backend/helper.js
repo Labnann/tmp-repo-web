@@ -8,7 +8,7 @@ function endResponseWithJSON(res, data, status = 200) {
 }
 
 
-function getId(urlPath) {
+function getLastPart(urlPath) {
   const segments = urlPath.split('/');
   return segments[2] || null;
 }
