@@ -35,5 +35,6 @@ function endResponseWithHTML(res, html, status = 200) {
 module.exports = {
     endResponseWithJSON,
     endResponseWithText,
-    endResponseWithHTML
+    endResponseWithHTML,
+    getLastPart
 };
